@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Cairn">
+  <defs>
+    <radialGradient id="halo" cx="50%" cy="44%" r="46%">
+      <stop offset="0%" stop-color="#e8d8b9" stop-opacity="0.34" />
+      <stop offset="52%" stop-color="#8ba089" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#141714" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="stoneLight" cx="42%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#f3eee4" />
+      <stop offset="60%" stop-color="#cfc5b2" />
+      <stop offset="100%" stop-color="#9e9584" />
+    </radialGradient>
+    <radialGradient id="stoneMid" cx="40%" cy="34%" r="70%">
+      <stop offset="0%" stop-color="#b7c2b0" />
+      <stop offset="58%" stop-color="#7c8a79" />
+      <stop offset="100%" stop-color="#4e594d" />
+    </radialGradient>
+    <radialGradient id="stoneBase" cx="42%" cy="32%" r="70%">
+      <stop offset="0%" stop-color="#768173" />
+      <stop offset="62%" stop-color="#495247" />
+      <stop offset="100%" stop-color="#2c332b" />
+    </radialGradient>
+  </defs>
+
+  <rect width="512" height="512" fill="#141714" />
+  <circle cx="256" cy="232" r="218" fill="url(#halo)" />
+
+  <circle cx="256" cy="256" r="168" fill="none" stroke="#e8dfc8" stroke-opacity="0.14" stroke-width="2" />
+  <circle cx="256" cy="256" r="132" fill="none" stroke="#e8dfc8" stroke-opacity="0.10" stroke-width="1.5" />
+
+  <!-- Grounded bottom cairn stone -->
+  <ellipse cx="256" cy="326" rx="98" ry="38" fill="url(#stoneBase)" />
+  <!-- Middle cairn stone -->
+  <ellipse cx="256" cy="264" rx="68" ry="31" fill="url(#stoneMid)" />
+  <!-- Upper luminous stone -->
+  <ellipse cx="256" cy="208" rx="39" ry="26" fill="url(#stoneLight)" />
+</svg>

@@ -1,0 +1,6 @@
+{
+  "name": "Cairn",
+  "description": "A quiet, offline-first sanctuary for slowing the heartbeat, deepening breath, and listening to acoustic rhythm, wind, and shared human stillness.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
